@@ -4,5 +4,5 @@ A fully responsive and modern portfolio website built with only HTML and CSS. Pe
 ## 🚀 DEMO  
 
 🔗 [Download ]:
-	Hello Everyone ! I'M SANDY.
+	Hello Everyone ! I'M Riyas.
 this is my portfolio.
